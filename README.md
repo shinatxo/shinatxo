@@ -12,7 +12,7 @@ GMC-registered doctor (MBBS, St George's 2019) working on **clinical AI safety a
 #### The progression so far
 
 - **Dec 2024 →** Started full-stack from scratch (Codecademy) — JS games → [portfolio-website](https://github.com/shinatxo/portfolio-website) showcasing them
-- **2025 →** First real full-stack build — [to-do-list-app](https://github.com/shinatxo/to-do-list-app) (Spring Boot + MongoDB + Spring Security, deployed on Render)
+- **2025 →** First real full-stack build — [to-do-list-app](https://github.com/shinatxo/to-do-list-app) (Spring Boot, MongoDB and React)
 - **2026 →** Cloud and clinical AI — [portfolio-site](https://github.com/shinatxo/portfolio-site), AWS SAA-C03 passed (Aug), then [ai-discharge-summary](https://github.com/shinatxo/ai-discharge-summary) and its clinical safety case.
 
 #### What I work in
